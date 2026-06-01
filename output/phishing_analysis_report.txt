@@ -1,0 +1,62 @@
+
+======================================================================
+PHISHING EMAIL ANALYSIS REPORT
+Generated: 2026-06-01 01:57:06
+======================================================================
+
+EMAIL DETAILS:
+  Subject:        URGENT: Your Amazon Account Has Been Suspended - Immediate Action Required
+  From:           Amazon Security Team <security@amaz0n-security-update.com>
+  To:             victim@gmail.com
+  Date:           Thu, 15 May 2025 08:23:41 -0700
+  Sender Domain:  amaz0n-security-update.com
+
+AUTHENTICATION:
+  SPF:    NONE (no record for sending domain)
+  DKIM:   NONE (message not signed)
+  DMARC:  FAIL (domain verification failed)
+
+PHISHING INDICATORS (12 total):
+──────────────────────────────────────────────────
+   1. DOMAIN SPOOFING: 'amaz0n-security-update.com' impersonates Amazon
+   2. URGENCY LANGUAGE: ['immediately', 'action required', '24 hours', 'permanent', 'suspended', 'closed', 'now']
+   3. THREATENING LANGUAGE: ['suspended', 'permanent', 'closed', 'unusual activity', 'failed login']
+   4. ACTION DEMANDS: ['click', 'verify', 'update']
+   5. SUSPICIOUS X-Mailer: PHP/8.1.2 (http://www.amaz0n-security-update.com/mailer) (common in phishing scripts)
+   6. NO DKIM SIGNATURE: Message not cryptographically signed
+   7. DMARC FAIL: Domain authentication failed
+   8. RETURN-PATH MISMATCH: Envelope sender differs from From header
+   9. SPF NONE: No SPF record for sending domain
+  10. FAKE AMAZON DOMAIN: Uses lookalike 'amaz0n' instead of 'amazon'
+  11. SUSPICIOUS PHONE: Toll-free number 1-800-555-0199 is fictitious
+  12. TRACKING PARAMETERS: URL contains token and uid parameters (credential theft)
+
+RISK LEVEL: HIGH
+
+KEY FINDINGS:
+  1. The email originates from a typosquatted domain (amaz0n-security-update.com)
+     impersonating Amazon Security
+  2. All email authentication mechanisms fail (SPF/DKIM/DMARC)
+  3. Contains a credential harvesting link with tracking parameters
+  4. Uses urgency and fear tactics (account suspension, 24-hour deadline)
+  5. Includes fictitious support contact information
+  6. Sent via PHP mailer script (common in phishing campaigns)
+  7. Message-ID domain doesn't match sender domain
+
+RECOMMENDATIONS:
+  1. DO NOT click any links in this email
+  2. DO NOT reply or provide any information
+  3. DO NOT call the phone number provided
+  4. Report as phishing to your email provider
+  5. If concerned, go directly to amazon.com in your browser (not via email links)
+  6. Change your Amazon password if you clicked any links
+  7. Enable 2FA on your Amazon account
+  8. Check recent account activity on the official Amazon website
+
+TOOLS USED:
+  - Python email.parser (RFC 5322 header parsing)
+  - Email header manual analysis (SPF/DKIM/DMARC interpretation)
+  - URL analysis (domain comparison, parameter extraction)
+  - Content analysis (language pattern matching, urgency detection)
+
+======================================================================

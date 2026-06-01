@@ -1,0 +1,65 @@
+Return-Path: <bounces@amaz0n-security-update.com>
+Received: from mail-server.amaz0n-security-update.com (192.168.1.105)
+    by mx.google.com with ESMTP id abc123def456
+    for <victim@gmail.com>;
+    Thu, 15 May 2025 08:23:41 -0700 (PDT)
+Received-SPF: none (google.com: bounces@amaz0n-security-update.com does not designate
+    192.168.1.105 as permitted sender) client-ip=192.168.1.105;
+Authentication-Results: mx.google.com;
+    dkim=none;
+    spf=none (google.com: bounces@amaz0n-security-update.com does not designate
+    192.168.1.105 as permitted sender) smtp.mailfrom=bounces@amaz0n-security-update.com;
+    dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=amaz0n-security-update.com
+From: "Amazon Security Team" <security@amaz0n-security-update.com>
+To: <victim@gmail.com>
+Subject: URGENT: Your Amazon Account Has Been Suspended - Immediate Action Required
+Date: Thu, 15 May 2025 08:23:41 -0700 (PDT)
+Message-ID: <202505150823.abc123@amaz0n-security-update.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+X-Mailer: PHP/8.1.2 (http://www.amaz0n-security-update.com/mailer)
+X-Priority: 1 (Highest)
+X-MSMail-Priority: High
+Importance: High
+
+<!DOCTYPE html>
+<html>
+<head><title>Amazon Security Alert</title></head>
+<body style="font-family: Arial, sans-serif;">
+<div style="max-width: 600px; margin: 0 auto; border: 1px solid #ddd;">
+    <div style="background: #232f3e; padding: 20px; text-align: center;">
+        <img src="https://amaz0n-security-update.com/images/amazon-logo.png"
+             alt="Amazon" width="150">
+    </div>
+    <div style="padding: 30px;">
+        <h2 style="color: #d32f2f;">⚠️ Account Security Alert</h2>
+        <p>Dear Valued Customer,</p>
+        <p>We have detected <strong>unusual activity</strong> on your Amazon account.
+           Your account has been <span style="color: red; font-weight: bold;">TEMPORARILY SUSPENDED</span>
+           due to multiple failed login attempts from an unrecognized device.</p>
+        <p><strong>Action Required:</strong> You must verify your identity within
+           <span style="color: red;">24 HOURS</span> or your account will be
+           <strong>PERMANENTLY CLOSED</strong>.</p>
+        <p>Please click the button below to verify your account immediately:</p>
+        <div style="text-align: center; margin: 30px 0;">
+            <a href="http://amaz0n-security-update.com/verify-account?token=abc123&uid=98765"
+               style="background: #ff9900; color: white; padding: 15px 40px;
+                      text-decoration: none; border-radius: 5px; font-size: 18px;">
+                🔒 Verify My Account Now
+            </a>
+        </div>
+        <p style="color: #666; font-size: 12px;">
+            If you did not request this change, please contact us immediately at
+            <a href="mailto:support@amaz0n-security-update.com">support@amaz0n-security-update.com</a>
+            or call our toll-free number: <strong>1-800-555-0199</strong>
+        </p>
+        <hr style="border: 1px solid #eee;">
+        <p style="color: #999; font-size: 11px;">
+            This is an automated message from Amazon Security Department.<br>
+            © 2025 Amazon.com, Inc. or its affiliates. All rights reserved.<br>
+            410 Terry Avenue N, Seattle, WA 98109
+        </p>
+    </div>
+</div>
+</body>
+</html>

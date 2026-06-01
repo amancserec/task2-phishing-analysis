@@ -1,0 +1,24 @@
+{
+  "total_indicators": 12,
+  "risk_level": "HIGH",
+  "sender_domain": "amaz0n-security-update.com",
+  "authentication": {
+    "spf": "none",
+    "dkim": "none",
+    "dmarc": "fail"
+  },
+  "indicators": [
+    "DOMAIN SPOOFING: 'amaz0n-security-update.com' impersonates Amazon",
+    "URGENCY LANGUAGE: ['immediately', 'action required', '24 hours', 'permanent', 'suspended', 'closed', 'now']",
+    "THREATENING LANGUAGE: ['suspended', 'permanent', 'closed', 'unusual activity', 'failed login']",
+    "ACTION DEMANDS: ['click', 'verify', 'update']",
+    "SUSPICIOUS X-Mailer: PHP/8.1.2 (http://www.amaz0n-security-update.com/mailer) (common in phishing scripts)",
+    "NO DKIM SIGNATURE: Message not cryptographically signed",
+    "DMARC FAIL: Domain authentication failed",
+    "RETURN-PATH MISMATCH: Envelope sender differs from From header",
+    "SPF NONE: No SPF record for sending domain",
+    "FAKE AMAZON DOMAIN: Uses lookalike 'amaz0n' instead of 'amazon'",
+    "SUSPICIOUS PHONE: Toll-free number 1-800-555-0199 is fictitious",
+    "TRACKING PARAMETERS: URL contains token and uid parameters (credential theft)"
+  ]
+}
